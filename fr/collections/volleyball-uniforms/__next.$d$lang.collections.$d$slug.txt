@@ -1,5 +1,0 @@
-1:"$Sreact.fragment"
-2:I[39756,["/sportswear-preview/_next/static/chunks/ff1a16fafef87110.js","/sportswear-preview/_next/static/chunks/7340adf74ff47ec0.js"],"default"]
-3:I[80320,["/sportswear-preview/_next/static/chunks/7c3a0666c416d4b7.js","/sportswear-preview/_next/static/chunks/995a3665f45f816d.js","/sportswear-preview/_next/static/chunks/fb8a66a4baa354b3.js","/sportswear-preview/_next/static/chunks/d967af775bedc7e8.js","/sportswear-preview/_next/static/chunks/e4c8ee7bb54d79bc.js"],"default"]
-4:I[37457,["/sportswear-preview/_next/static/chunks/ff1a16fafef87110.js","/sportswear-preview/_next/static/chunks/7340adf74ff47ec0.js"],"default"]
-0:{"buildId":"k_QDgOs849Ywdy_yzc1ka","rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/sportswear-preview/_next/static/chunks/e4c8ee7bb54d79bc.js","async":true}]],"template":["$","$L4",null,{}]}]]}],"loading":null,"isPartial":false}

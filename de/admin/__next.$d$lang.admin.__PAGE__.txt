@@ -1,9 +1,0 @@
-1:"$Sreact.fragment"
-2:I[47257,["/sportswear-preview/_next/static/chunks/ff1a16fafef87110.js","/sportswear-preview/_next/static/chunks/7340adf74ff47ec0.js"],"ClientPageRoot"]
-3:I[89462,["/sportswear-preview/_next/static/chunks/7c3a0666c416d4b7.js","/sportswear-preview/_next/static/chunks/995a3665f45f816d.js","/sportswear-preview/_next/static/chunks/fb8a66a4baa354b3.js","/sportswear-preview/_next/static/chunks/d967af775bedc7e8.js","/sportswear-preview/_next/static/chunks/e13350b394237273.js","/sportswear-preview/_next/static/chunks/61217141abe9d8f7.js"],"default"]
-6:I[97367,["/sportswear-preview/_next/static/chunks/ff1a16fafef87110.js","/sportswear-preview/_next/static/chunks/7340adf74ff47ec0.js"],"OutletBoundary"]
-7:"$Sreact.suspense"
-0:{"buildId":"k_QDgOs849Ywdy_yzc1ka","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{"lang":"de"},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/sportswear-preview/_next/static/chunks/e13350b394237273.js","async":true}],["$","script","script-1",{"src":"/sportswear-preview/_next/static/chunks/61217141abe9d8f7.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
-4:{}
-5:{"lang":"de"}
-8:null
