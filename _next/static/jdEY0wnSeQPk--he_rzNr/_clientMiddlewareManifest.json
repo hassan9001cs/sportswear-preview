@@ -1,0 +1,6 @@
+[
+  {
+    "regexp": "^\\/sportswear-preview(?:\\/(_next\\/data\\/[^/]{1,}))?(?:\\/((?!api|_next\\/static|_next\\/image|favicon.ico|robots.txt|sitemap.xml|assets|.*\\.(?:svg|png|jpg|jpeg|gif|webp|txt|xml|ico)$).*))(\\\\.json)?[\\/#\\?]?$",
+    "originalSource": "/((?!api|_next/static|_next/image|favicon.ico|robots.txt|sitemap.xml|assets|.*\\.(?:svg|png|jpg|jpeg|gif|webp|txt|xml|ico)$).*)"
+  }
+]
